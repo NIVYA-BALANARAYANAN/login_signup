@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style1.css">
+    <title>Login</title>
+</head>
+<body>
+  
+    <form id="form">
+        <p>Already Signed-up ?</p>
+        <p>Login here   </p>
+        <label for="uname">Username</label>
+        <input type="text" id="uname" placeholder="Username">
+        
+        <label for="pass">Password</label>
+        <input type="password" id="pass" placeholder="Password">
+        <button type="submit">LOG-IN</button>
+    </form>
+
+    <script>
+      document.getElementById("form")
+      form. addEventListener("submit",function(e){
+      e.preventDefault()
+
+    
+      let username=document.getElementById("uname").value
+      let pwd=document.getElementById("pass").value
+
+        
+      let setName= localStorage.getItem("username")
+      let Setpass=  localStorage.getItem("pwd")
+
+      if(username===""){
+        alert("enter the name")
+      }
+      if(pwd===""){
+        alert("enter the email")
+      }
+      if(username===setName&& pwd===Setpass){
+        alert("form submited")
+        window.location.href="dashboard.html"
+
+      }
+      else{
+        alert("enter the correct name & pass")
+      }
+    })
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div>TVK TECH 
+        <img src="logo.png" alt="logo" id="logo">
+        <p class="uname"></p>
+    </div>
+
+    <h1>Welcomes!!</h1> 
+
+<script>
+    let profileImg = document.getElementById("logo");
+    let username=document.querySelector(".uname");
+
+    
+    let storedName= localStorage.getItem("username")
+
+    profileImg.addEventListener("click", () => {
+        if(storedName){
+            username.textContent = storedName;
+        }
+    })
+</script>
+</body>
+</html>

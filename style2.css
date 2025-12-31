@@ -1,0 +1,46 @@
+body{
+    background-image: url("pexels-pixabay.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    height: 100vh;
+}
+
+div{
+    position: relative;
+    padding: 50px;
+    height: 55px;
+    padding-left: 0;
+    border: 1px solid white;
+    background-color: rgb(254, 183, 107,0.7);
+    width: 97.3%;
+    font-size: 82px;
+}
+
+div img{
+    position: absolute;
+    top: 40px;
+    right: 30px;
+    cursor: pointer;
+    height: 50px;
+    width: 50px;
+    filter: blur(0.5px);
+}
+
+p.uname{
+    position: absolute;
+    font-size: 23px;
+    font-weight: bold;
+    top:85px;
+    right: 28px;
+}
+
+
+h1{
+    text-align: center;
+    color: rgb(86, 46, 1);
+    font-size: 300px;
+    text-shadow: 3px 3px 15px white;
+    
+}

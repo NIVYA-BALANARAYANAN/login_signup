@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Signup</title>
+</head>
+<body>
+<h2 style="color: black; font-size:30px;">SIGN-UP</h2>
+<form onsubmit=" signup(event)">
+<div>
+    <Label for="uname">Username:</Label>
+    <input type="text" id="uname" placeholder="username"><br>
+    <label for="mail">Mail-ID:</label>
+    <input type="text" id="mail" placeholder="Mail-ID"><br>
+    <label for="pass">Password:</label>
+    <input type="password" id="pass" placeholder="Password"><br>
+    <label for="cpass">Confirm Password:</label>
+    <input type="password" id="cpass" placeholder="Password"><br>
+    <button type="submit">SIGN-UP</button>
+</div>
+</form>
+
+<script>
+    function signup(e){
+        e.preventDefault()
+        
+    let username=document.getElementById("uname").value.trim()
+    let mailid= document.getElementById("mail").value
+    let pwd=document.getElementById("pass").value
+    let cpwd=document.getElementById("cpass").value
+
+    if(username===""){
+        alert("enter your username")
+        return false
+    }
+
+    let nameValidation= /^[A-Z][a-z]{2,}$/
+    if(!nameValidation.test(username)){
+        alert("enter first letter as capital and atleast 3 letters as username")
+        return false;
+    }
+
+    if(mailid===""){
+        alert("enter your email")
+        return false;
+
+    }
+
+    if(pwd===""){
+        alert("Enter password")
+        return false;
+    }
+
+    if(cpwd !==pwd){
+        alert("password not match")
+        return false;
+    }
+
+    localStorage.setItem("username",username)
+    localStorage.setItem("mailid",mailid)
+    localStorage.setItem("pwd",pwd)
+        alert("Signed-up successfully")
+
+    window.location.href="logIn.html"
+}
+</script>
+</body>
+</html>
